@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five packs, a packaging design series by SFX Studio</title>
+<meta name="description" content="Sardines, hot sauce, soap, light bulbs and dog food. Five concept packs you understand before you read them, with flat dielines to download.">
+<meta property="og:title" content="Five packs you understand before you read them">
+<meta property="og:description" content="Sardines, hot sauce, soap, light bulbs and dog food. A packaging design series by SFX Studio.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/five-packs-concept/promo/cover.jpg">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=Unbounded:wght@400;900&family=Big+Shoulders+Display:wght@700;900&family=Poiret+One&family=Familjen+Grotesk:wght@500;700&family=Gabarito:wght@600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#sardines">Skip to the packs</a>
+
+<header class="top">
+  <h1>Five packs you understand before you read them</h1>
+  <p>A packaging series by SFX Studio. Every brand here is invented, every pack comes with a flat file.</p>
+</header>
+<nav class="doors" aria-label="The five packs">
+  <a href="#sardines"><img src="img/comprida-2.jpg" width="1024" height="1536" alt=""><span>Sardines</span></a>
+  <a href="#sauce"><img src="img/match-1.jpg" width="1536" height="1024" alt=""><span>Hot sauce</span></a>
+  <a href="#dog"><img src="img/dog-2.jpg" width="1024" height="1536" alt="" fetchpriority="high"><span>Dog food</span></a>
+  <a href="#soap"><img src="img/veine-2.jpg" width="1024" height="1536" alt=""><span>Soap</span></a>
+  <a href="#bulbs"><img src="img/skum-2.jpg" width="1024" height="1536" alt=""><span>Light bulbs</span></a>
+</nav>
+
+<main>
+<section class="fish" id="sardines">
+  <img class="wide" src="img/comprida-1.jpg" width="1536" height="1024" loading="lazy" alt="Three sardine tins in a row, red, yellow and green, with one blue fish running across all of them">
+  <div class="say">
+    <h2>One sardine, as many tins as you like</h2>
+    <p>Comprida means long in Portuguese. The head is on the tomato tin, the tail is on the olive oil tin, and the lemon one in the middle repeats without a seam. A shop can build a fish the length of its shelf.</p>
+  </div>
+  <div class="shelf" id="shelf" tabindex="0" role="img" aria-label="A row of 3 tins forming one fish"></div>
+  <div class="tins"><button type="button" id="less">Take a tin away</button><button type="button" id="more">Add a tin</button><output id="len" aria-live="polite"></output></div>
+  <div class="pair"><img src="img/comprida-3.jpg" width="1536" height="1024" loading="lazy" alt="Lunch with an open tin of sardines in tomato sauce, toast and lemon"><img src="img/comprida-2.jpg" width="1024" height="1536" loading="lazy" alt="A stack of tins with the word comprida on every side"></div>
+</section>
+
+<section class="match" id="sauce">
+  <div class="say">
+    <h2>The hotter it is, the less label is left</h2>
+    <p>Last Match comes in three heats. Strike one has a singed edge, strike three is nearly ash. You can pick the right bottle from across the room, or in the dark by touch.</p>
+  </div>
+  <div class="burn">
+    <canvas id="burn" width="1200" height="640" role="img" aria-label="The Last Match label burning away as the heat goes up"></canvas>
+    <label for="heat">Turn up the heat <output id="shu"></output></label>
+    <input type="range" id="heat" min="0" max="100" value="30">
+  </div>
+  <img class="wide" src="img/match-1.jpg" width="1536" height="1024" loading="lazy" alt="Three hot sauce bottles, each with more of its label burnt away">
+  <div class="pair flip"><img src="img/match-2.jpg" width="1024" height="1536" loading="lazy" alt="The three pack carton, designed like a giant matchbox with a striker strip"><img src="img/match-3.jpg" width="1536" height="1024" loading="lazy" alt="The hottest bottle on a barbecue table at dusk"></div>
+</section>
+
+<section class="soap" id="soap">
+  <img class="tall" src="img/veine-2.jpg" width="1024" height="1536" loading="lazy" alt="Hands tearing a purple marbled wrap, the soap inside has the same marbling">
+  <div class="say">
+    <h2>The wrap is a slice of the soap</h2>
+    <p>Veine is the French word for a vein in marble. It also means luck. The paper carries the swirls of the bar inside, so nobody has to open one in the shop to see what they are buying.</p>
+    <img src="img/veine-1.jpg" width="1536" height="1024" loading="lazy" alt="Three wrapped soaps, olive, lavender and salt">
+  </div>
+  <img class="wide" src="img/veine-3.jpg" width="1536" height="1024" loading="lazy" alt="A block of olive soap being cut into slices with a wire">
+</section>
+
+<section class="bulbs" id="bulbs" data-k="2200">
+  <div class="say">
+    <h2>The box is the colour of the light</h2>
+    <p>Few people know what 2700 kelvin looks like. Everyone knows what a quarter past eight looks like. Each Skumring box is printed with a sky, and the sun is a hole with the real bulb behind it.</p>
+    <fieldset class="hours"><legend>What time should it be indoors?</legend>
+      <label><input type="radio" name="k" value="2200" checked><span>21:40</span></label><label><input type="radio" name="k" value="2700"><span>20:15</span></label><label><input type="radio" name="k" value="4000"><span>12:00</span></label>
+    </fieldset>
+    <p id="kelvin" aria-live="polite"></p>
+  </div>
+  <div class="sun" aria-hidden="true"><i></i><b id="kn">2200</b></div>
+  <img class="wide" src="img/skum-1.jpg" width="1536" height="1024" loading="lazy" alt="Three bulb boxes on a shelf, each glowing in its own colour through a round window">
+  <div class="pair flip"><img src="img/skum-2.jpg" width="1024" height="1536" loading="lazy" alt="The sunset box held up against a real sunset over the harbour"><img src="img/skum-3.jpg" width="1536" height="1024" loading="lazy" alt="A dinner table under an amber bulb with the 21:40 box beside it"></div>
+</section>
+
+<section class="dog" id="dog">
+  <div class="say">
+    <h2>A large dog does not fit on the bag</h2>
+    <p>Dog food is sold by the size of the dog, usually in small print. Actual Dog prints small and medium dogs at life size, so you hold the bag next to yours and compare. The large one simply won’t fit, which tells you everything.</p>
+  </div>
+  <img class="wide" src="img/dog-1.jpg" width="1536" height="1024" loading="lazy" alt="Three bags of dog food with a whole small dog, half a medium dog and only the face of a large dog">
+  <div class="nose">
+    <div class="ruler">
+      <h3>Meet her at actual size</h3>
+      <p>Hold a bank card against the screen and drag until the outline matches it. Her nose is about 7 cm across.</p>
+      <div class="card" id="card" aria-hidden="true"></div>
+      <label for="cal">Card size on your screen</label>
+      <input type="range" id="cal" min="180" max="560" value="324">
+    </div>
+    <div class="real" id="real" role="img" aria-label="A Great Dane face shown at about real size"></div>
+  </div>
+  <div class="pair"><img src="img/dog-3.jpg" width="1536" height="1024" loading="lazy" alt="A real dachshund sitting next to the bag, the same size as the printed one"><img src="img/dog-2.jpg" width="1024" height="1536" loading="lazy" alt="A person holding the large dog bag, the printed face hides their head"></div>
+</section>
+
+<section class="flats" id="flats">
+  <h2>Flat, folded and ready for a printer to check</h2>
+  <div class="bench">
+    <div class="list" role="tablist" aria-label="Flat files" aria-orientation="vertical" id="tabs"></div>
+    <div class="sheet" id="sheet" role="tabpanel" tabindex="0"><img id="flat" width="1400" height="1980" alt=""><p><span id="spec"></span> <a id="pdf" download>Download the PDF</a></p></div>
+  </div>
+</section>
+
+<section class="end">
+  <h2>Have a product that needs a pack?</h2>
+  <p>Send a photo of it, its size and one sentence about who buys it.</p>
+  <a class="go" href="https://www.fiverr.com/sfx501">Write to SFX Studio on Fiverr</a>
+</section>
+</main>
+<footer><p>Comprida, Last Match, Veine, Skumring and Actual Dog are fictional brands. Ingredients, barcodes and test values are samples. The pack artwork and flats are designed by SFX Studio, the product photos are made with AI from that artwork.</p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
